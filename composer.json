@@ -1,0 +1,19 @@
+{
+    "name": "fredikaputra/socialite-boilerplate",
+    "description": "An abstract controller boilerplate for Laravel Socialite to standardize OAuth authentication, linking, and token revocation across multiple providers.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "FredikaPutra\\SocialiteBoilerplate\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "I Putu Fredika Putra",
+            "email": "paulusfredika@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
